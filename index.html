@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no">
+<title>8 Months &amp; Counting — For Scharizze</title>
+<meta name="description" content="A love letter, built like a level.">
+
+<!-- Fonts: stenciled military / elegant serif / futuristic geometric, + a clean body face -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Orbitron:wght@500;700;900&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= BOOT / ENTER SCREEN ================= -->
+<div id="boot-screen">
+  <div class="boot-noise"></div>
+  <div class="boot-scanline"></div>
+  <div class="boot-content">
+    <p class="boot-eyebrow">SAFE ROOM PROTOCOL</p>
+    <h1 class="boot-title">FOR SCHARIZZE</h1>
+    <p class="boot-sub">Put your headphones on, bebeku.</p>
+    <button id="enter-btn" class="enter-btn">
+      <span class="enter-btn-bracket">[</span> HOLD TO ENTER <span class="enter-btn-bracket">]</span>
+    </button>
+    <p class="boot-hint">tap and hold the door</p>
+  </div>
+</div>
+
+<!-- ================= CORRIDOR (one-shot walk-in) ================= -->
+<div id="corridor-screen" aria-hidden="true">
+  <div class="corridor-vignette"></div>
+  <div class="corridor-flicker"></div>
+  <div class="corridor-perspective">
+    <div class="corridor-wall left"></div>
+    <div class="corridor-wall right"></div>
+    <div class="corridor-floor"></div>
+    <div class="corridor-ceiling"></div>
+    <div class="corridor-graffiti">
+      <img src="assets/images/ui-graffiti-arrow.png" alt="" aria-hidden="true">
+    </div>
+
+    <div class="corridor-door">
+      <img class="door-img" src="assets/images/ui-door.jpg" alt="Safe room door">
+      <div class="door-glow"></div>
+    </div>
+  </div>
+  <div class="corridor-hud">
+    <span class="hud-item">❤ 100</span>
+    <span class="hud-item objective">OBJECTIVE: REACH THE SAFE ROOM</span>
+  </div>
+  <div class="corridor-skip">tap to skip</div>
+</div>
+
+<!-- ================= MAIN SCROLLING EXPERIENCE ================= -->
+<main id="experience" aria-hidden="true">
+
+  <!-- SAFEROOM MESSAGE -->
+  <section id="saferoom" class="scene">
+    <div class="saferoom-bg"></div>
+    <div class="saferoom-graffiti g1">THE BEST IS YET TO COME</div>
+    <div class="saferoom-graffiti g2">SAFE HOUSE</div>
+    <div class="saferoom-planks"></div>
+
+    <div class="saferoom-egg egg-names">
+      <img src="assets/images/ui-egg-names.png" alt="" aria-hidden="true">
+    </div>
+    <div class="saferoom-egg egg-loveyous">
+      <img src="assets/images/ui-egg-loveyous.png" alt="" aria-hidden="true">
+    </div>
+
+    <div id="message-card" class="message-card">
+      <div class="message-card-header">
+        <span class="message-tag">TRANSMISSION RECEIVED</span>
+      </div>
+      <p class="message-body">
+        Here's to the best girlfriend in the world. Dear Scharizze Ann Barqueros,
+        we've been officially in a relationship for
+        <strong id="duration-counter">8 months and 9 days</strong>,
+        tagal na no? In honor of Girlfriend's Day, please accept this token of my
+        appreciation to you. I love you so so much, bebeku!
+      </p>
+      <div class="message-footer">
+        <span class="message-date">since Nov 23, 2025</span>
+      </div>
+    </div>
+
+    <div class="scroll-cue">
+      <span>scroll down</span>
+      <div class="scroll-cue-line"><i></i></div>
+    </div>
+  </section>
+
+  <!-- MUSEUM GALLERY -->
+  <section id="museum" class="scene">
+    <div class="museum-bg"></div>
+
+    <header class="section-heading museum-heading">
+      <p class="section-eyebrow">EXHIBIT I</p>
+      <h2 class="section-title">A Gallery of Us</h2>
+      <p class="section-sub">ten moments, framed</p>
+    </header>
+
+    <div class="gallery museum-gallery" id="museum-gallery"></div>
+  </section>
+
+  <!-- TRANSITION STRIP -->
+  <section id="warp" class="scene warp-scene">
+    <div class="warp-grid"></div>
+    <div class="warp-label">RECALIBRATING DOMAIN...</div>
+  </section>
+
+  <!-- TECH GALLERY -->
+  <section id="tech" class="scene">
+    <div class="tech-bg"></div>
+    <div class="tech-scanlines"></div>
+
+    <header class="section-heading tech-heading">
+      <p class="section-eyebrow">EXHIBIT II // ARCHIVE.02</p>
+      <h2 class="section-title">Us in Other Worlds</h2>
+      <p class="section-sub">ten more, rendered forward</p>
+    </header>
+
+    <div class="gallery tech-gallery" id="tech-gallery"></div>
+  </section>
+
+  <!-- FINALE VIDEO -->
+  <section id="finale" class="scene finale-scene">
+    <div class="finale-bg"></div>
+    <div class="spotlight spotlight-left"></div>
+    <div class="spotlight spotlight-right"></div>
+
+    <header class="section-heading finale-heading">
+      <p class="section-eyebrow">FINAL CUTSCENE</p>
+      <h2 class="section-title">Watch. Me Make 4 U</h2>
+    </header>
+
+    <div class="video-frame">
+      <video id="finale-video" playsinline controls preload="metadata"
+             poster="assets/video/poster.jpg">
+        <source src="assets/video/video.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <p class="finale-closing">happy girlfriend's day, bebeku. here's to more.</p>
+  </section>
+
+</main>
+
+<!-- ================= AUDIO ================= -->
+<audio id="audio-intro" src="assets/audio/intro-l4d2.mp3" preload="auto" loop></audio>
+<audio id="audio-jazz" src="assets/audio/jazz.mp3" preload="auto" loop></audio>
+<audio id="audio-museum" src="assets/audio/museum-ambiance.mp3" preload="auto" loop></audio>
+<audio id="audio-footsteps" src="assets/audio/footsteps.mp3" preload="auto"></audio>
+<audio id="audio-doorbust" src="assets/audio/door-open.mp3" preload="auto"></audio>
+
+<button id="mute-btn" aria-label="Toggle sound">
+  <span class="mute-icon">🔊</span>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
